@@ -1,0 +1,14 @@
+def solve(s):
+    if n==1:
+        cnt[0]=cnt[0]+1
+        return cnt
+    self.solve(n-1,A,C,B,cnt)
+    self.solve(1,A,B,C,cnt)
+    self.solve(n-1,B,A,C,cnt)
+    
+def towerOfHanoi(self, n, fromm, to, aux):
+    cnt[0]
+    self.solve(n,fromm,to,aux,cnt)
+    return cnt[0]
+    
+    
